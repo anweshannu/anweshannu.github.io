@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anweshmandaloju.vercel.app/sitemap.xml
